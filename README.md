@@ -20,11 +20,11 @@ Clinical trials project management & product development for respiratory monitor
 
 **Boehringer Ingelheim**
 
-Workflow automation and data visualization within the Medical Affairs team
+Workflow automation and data visualization for the entire South American Medical Affairs team
 
 **National Atomic Energy Commission (CNEA)**
 
-Design and development of a microfluidic device for heranostic microbubble generation
+Design and development of a microfluidic device for theranostic microbubble generation
 
 ## Tech Stack
 
