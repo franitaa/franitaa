@@ -10,19 +10,19 @@ Accessible healthcare · Human-centered design · Product engineering
 
 ## Experience
 
-**SHL Medical · Cornell University**
+* **SHL Medical · Cornell University**
 
 Biomedical engineering design project focused on novel drug-delivery technologies
 
-**FluxMed / MBMed**
+* **FluxMed / MBMed**
 
 Clinical trials project management & product development for respiratory monitoring technologies
 
-**Boehringer Ingelheim**
+* **Boehringer Ingelheim**
 
 Workflow automation and data visualization for the entire South American Medical Affairs team
 
-**National Atomic Energy Commission (CNEA)**
+* **National Atomic Energy Commission (CNEA)**
 
 Design and development of a microfluidic device for theranostic microbubble generation
 
